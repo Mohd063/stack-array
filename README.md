@@ -21,5 +21,5 @@ It allows runtime interaction with the user to perform operations such as:
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/stack-array.git
+   git clone https://github.com/Mohd063/stack-array.git
    cd stack-array
